@@ -179,3 +179,4 @@ function rod(from: THREE.Vector3, to: THREE.Vector3, radius: number, color: numb
   return result;
 }
 
+function buildRunner() {

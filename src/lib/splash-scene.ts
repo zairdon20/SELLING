@@ -400,3 +400,4 @@ function buildLaptop() {
   const laptop = new THREE.Group();
   const base = mesh(new RoundedBoxGeometry(0.58, 0.03, 0.38, 3, 0.012), 0xcbd5e1, 0.3);
   const lid = new THREE.Group();
+  lid.position.set(0, 0.01, -0.18);

@@ -279,3 +279,4 @@ function buildRunner() {
         const p = phase + offset;
         const swing = Math.sin(p);
         // The knee folds while the leg travels forward, and is nearly
+        // straight while the foot is pushing back along the ground.

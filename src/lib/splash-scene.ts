@@ -424,3 +424,4 @@ function buildStreet() {
       const height = 2.5 + ((i * 7) % 4) * 0.45;
 
       const shop = new THREE.Group();
+      shop.position.set(x, 0, -4.5);

@@ -220,3 +220,4 @@ function buildRunner() {
   head.add(nose);
 
   for (const side of [-1, 1]) {
+    const eye = mesh(new THREE.SphereGeometry(0.024, 12, 10), COLORS.hair, 0.2);

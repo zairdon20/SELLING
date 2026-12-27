@@ -186,3 +186,4 @@ function buildRunner() {
 
   const torso = new THREE.Group();
   torso.rotation.z = -LEAN;
+  body.add(torso);

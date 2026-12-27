@@ -143,3 +143,4 @@ export function createSplashScene(
       renderer.domElement.remove();
     },
   };
+}

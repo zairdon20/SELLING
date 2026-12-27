@@ -168,3 +168,4 @@ function rod(from: THREE.Vector3, to: THREE.Vector3, radius: number, color: numb
   const direction = to.clone().sub(from);
   const result = mesh(
     new THREE.CylinderGeometry(radius, radius, direction.length(), 8),
+    color,

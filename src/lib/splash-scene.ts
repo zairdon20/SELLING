@@ -379,3 +379,4 @@ function buildCart() {
       body.rotation.z = Math.sin(time * 9) * 0.012;
       for (const wheel of wheels) wheel.rotation.z = -(time * SPEED) / 0.09;
       gadgets.forEach((gadget, i) => {
+        gadget.position.y =

@@ -207,3 +207,4 @@ function buildRunner() {
   torso.add(head);
   head.add(mesh(new THREE.SphereGeometry(0.2, 28, 22), COLORS.skin));
 
+  const hair = mesh(

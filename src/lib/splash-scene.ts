@@ -258,3 +258,4 @@ function buildRunner() {
   });
 
   const buildArm = (side: number) => {
+    const upper = limb(UPPER_ARM, 0.066, COLORS.shirt);

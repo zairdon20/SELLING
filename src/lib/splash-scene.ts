@@ -254,3 +254,4 @@ function buildRunner() {
     sole.position.set(0.07, -0.085, 0);
     foot.add(shoe, sole);
 
+    return { thigh, shin, foot, phase: side > 0 ? 0 : Math.PI };

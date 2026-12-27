@@ -190,3 +190,4 @@ function buildRunner() {
 
   const chest = mesh(new THREE.CapsuleGeometry(0.2, 0.36, 8, 20), COLORS.shirt);
   chest.position.y = 0.34;
+  chest.scale.set(0.85, 1, 1.1);

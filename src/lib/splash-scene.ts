@@ -335,3 +335,4 @@ function buildCart() {
     add(corner(0, x, -1), corner(0, x, 1), 0.008);
   }
   for (const z of [-0.5, 0, 0.5]) {
+    for (const x of [-1, 1]) add(corner(0, x, z), corner(1, x, z), 0.008);

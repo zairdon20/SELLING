@@ -268,3 +268,4 @@ function buildRunner() {
     hand.position.y = -FOREARM;
     fore.add(hand);
     return { upper, fore };
+  };

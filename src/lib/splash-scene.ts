@@ -444,3 +444,4 @@ function buildStreet() {
       street.add(shop);
 
       const dash = new THREE.Mesh(
+        new THREE.PlaneGeometry(1.5, 0.08),

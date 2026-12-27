@@ -110,3 +110,4 @@ export function createSplashScene(
 
   const render = () => renderer.render(scene, camera);
 
+  const observer = new ResizeObserver(() => {

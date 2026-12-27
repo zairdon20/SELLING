@@ -203,3 +203,4 @@ function buildRunner() {
 
   const head = new THREE.Group();
   head.position.set(0.02, 0.98, 0);
+  head.rotation.z = 0.16; // keep looking ahead despite the lean

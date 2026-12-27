@@ -370,3 +370,4 @@ function buildCart() {
   phone.rotation.set(0, 0.3, -0.14);
   const gadgets = [laptop, tablet, phone];
   const restingHeights = gadgets.map((gadget) => gadget.position.y);
+  body.add(...gadgets);

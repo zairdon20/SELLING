@@ -162,3 +162,4 @@ function limb(length: number, radius: number, color: number) {
   joint.add(segment);
   return joint;
 }
+

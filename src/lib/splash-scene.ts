@@ -43,3 +43,4 @@ export interface SplashScene {
 
 /** Throws if WebGL is unavailable; the caller decides what to show instead. */
 export function createSplashScene(
+  container: HTMLElement,

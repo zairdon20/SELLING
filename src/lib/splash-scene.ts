@@ -374,3 +374,4 @@ function buildCart() {
 
   return {
     root,
+    pose(time: number) {

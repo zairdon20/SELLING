@@ -248,3 +248,4 @@ function buildRunner() {
     const foot = new THREE.Group();
     foot.position.y = -SHIN;
     shin.add(foot);
+    const shoe = mesh(new RoundedBoxGeometry(0.29, 0.11, 0.14, 4, 0.045), COLORS.shoe);

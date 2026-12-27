@@ -322,3 +322,4 @@ function buildCart() {
   // Basket: a wire box that flares towards the top.
   const corner = (level: number, x: number, z: number) =>
     v(x * (0.4 + level * 0.1) + level * 0.04, 0.55 + level * 0.45, z * (0.24 + level * 0.06));
+  for (const level of [0, 0.5, 1]) {

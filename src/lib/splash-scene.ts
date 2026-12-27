@@ -429,3 +429,4 @@ function buildStreet() {
         new RoundedBoxGeometry(3.4, height, 1.2, 3, 0.08),
         palette[i % palette.length]
       );
+      wall.position.y = height / 2;

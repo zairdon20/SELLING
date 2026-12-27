@@ -425,3 +425,4 @@ function buildStreet() {
 
       const shop = new THREE.Group();
       shop.position.set(x, 0, -4.5);
+      const wall = mesh(

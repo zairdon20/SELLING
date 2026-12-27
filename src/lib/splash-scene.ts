@@ -221,3 +221,4 @@ function buildRunner() {
 
   for (const side of [-1, 1]) {
     const eye = mesh(new THREE.SphereGeometry(0.024, 12, 10), COLORS.hair, 0.2);
+    eye.position.set(0.18, 0.035, side * 0.075);

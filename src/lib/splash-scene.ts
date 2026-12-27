@@ -131,3 +131,4 @@ export function createSplashScene(
   return {
     dispose() {
       renderer.setAnimationLoop(null);
+      observer.disconnect();

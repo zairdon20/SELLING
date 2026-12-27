@@ -397,3 +397,4 @@ function buildSlab(width: number, height: number, screenColor: number) {
 }
 
 function buildLaptop() {
+  const laptop = new THREE.Group();

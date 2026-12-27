@@ -130,3 +130,4 @@ export function createSplashScene(
 
   return {
     dispose() {
+      renderer.setAnimationLoop(null);

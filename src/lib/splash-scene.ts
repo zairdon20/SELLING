@@ -261,3 +261,4 @@ function buildRunner() {
     const upper = limb(UPPER_ARM, 0.066, COLORS.shirt);
     upper.position.set(0, SHOULDER_HEIGHT, side * 0.27);
     torso.add(upper);
+    const fore = limb(0.27, 0.052, COLORS.skin);

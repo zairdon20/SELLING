@@ -394,3 +394,4 @@ function buildSlab(width: number, height: number, screenColor: number) {
   screen.position.z = 0.019;
   slab.add(screen);
   return slab;
+}

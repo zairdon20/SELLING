@@ -255,3 +255,4 @@ function buildRunner() {
     foot.add(shoe, sole);
 
     return { thigh, shin, foot, phase: side > 0 ? 0 : Math.PI };
+  });

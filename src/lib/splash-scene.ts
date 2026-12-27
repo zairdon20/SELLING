@@ -88,3 +88,4 @@ export function createSplashScene(
     const height = container.clientHeight || 1;
     renderer.setSize(width, height);
     camera.aspect = width / height;
+    // The wordmark covers the bottom of the screen; fit the scene above it.

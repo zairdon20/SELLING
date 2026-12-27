@@ -351,3 +351,4 @@ function buildCart() {
     [-0.24, 0.24].map((z) => {
       const wheel = new THREE.Group();
       wheel.position.set(x, 0.09, z);
+      const tyre = mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.05, 20), COLORS.trousers);

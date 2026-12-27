@@ -273,3 +273,4 @@ function buildRunner() {
   const swingingArm = buildArm(1);
 
   return {
+    root,

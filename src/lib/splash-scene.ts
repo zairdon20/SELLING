@@ -317,3 +317,4 @@ function buildCart() {
 
   const v = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);
   const add = (from: THREE.Vector3, to: THREE.Vector3, radius = 0.013, color = COLORS.metal) =>
+    body.add(rod(from, to, radius, color));

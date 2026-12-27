@@ -135,3 +135,4 @@ export function createSplashScene(
       scene.traverse((object) => {
         if (!(object instanceof THREE.Mesh)) return;
         object.geometry.dispose();
+        (object.material as THREE.Material).dispose();

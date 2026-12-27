@@ -134,3 +134,4 @@ export function createSplashScene(
       observer.disconnect();
       scene.traverse((object) => {
         if (!(object instanceof THREE.Mesh)) return;
+        object.geometry.dispose();

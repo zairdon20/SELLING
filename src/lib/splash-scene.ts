@@ -232,3 +232,4 @@ function buildRunner() {
     new THREE.TorusGeometry(0.055, 0.009, 8, 16, Math.PI),
     0xffffff
   );
+  smile.position.set(0.185, -0.06, 0);

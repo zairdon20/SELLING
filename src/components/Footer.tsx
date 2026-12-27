@@ -123,6 +123,9 @@ export function Footer({ whatsappNumber }: FooterProps) {
         <div className="flex flex-col md:flex-row items-center justify-between gap-4 text-sm text-neutral-400">
           <p>&copy; {currentYear} TwendaChina. All rights reserved.</p>
           <p>Quality electronics for everyone</p>
+          <Link href="/photo-credits" className="hover:text-white transition-colors">
+            Photo credits
+          </Link>
         </div>
       </div>
     </footer>

@@ -391,3 +391,4 @@ function buildSlab(width: number, height: number, screenColor: number) {
   const slab = new THREE.Group();
   slab.add(mesh(new RoundedBoxGeometry(width, height, 0.035, 4, 0.016), COLORS.device, 0.3));
   const screen = mesh(new THREE.PlaneGeometry(width * 0.9, height * 0.92), screenColor, 0.3);
+  screen.position.z = 0.019;

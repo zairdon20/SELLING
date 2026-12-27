@@ -372,3 +372,4 @@ function buildCart() {
   const restingHeights = gadgets.map((gadget) => gadget.position.y);
   body.add(...gadgets);
 
+  return {

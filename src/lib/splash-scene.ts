@@ -82,3 +82,4 @@ export function createSplashScene(
   scene.add(cart.root);
   const street = buildStreet();
   scene.add(street);
+

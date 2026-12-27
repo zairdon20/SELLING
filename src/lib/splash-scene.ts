@@ -200,3 +200,4 @@ function buildRunner() {
   const neck = mesh(new THREE.CylinderGeometry(0.07, 0.08, 0.16, 14), COLORS.skin);
   neck.position.y = 0.75;
   torso.add(neck);
+

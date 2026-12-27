@@ -274,3 +274,4 @@ function buildRunner() {
 
   return {
     root,
+    pose(phase: number) {

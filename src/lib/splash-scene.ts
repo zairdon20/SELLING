@@ -59,3 +59,4 @@ export function createSplashScene(
   const sun = new THREE.DirectionalLight(0xffffff, 2.6);
   sun.position.set(3, 7, 5);
   sun.castShadow = true;
+  sun.shadow.mapSize.set(1024, 1024);

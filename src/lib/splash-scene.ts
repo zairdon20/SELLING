@@ -85,3 +85,4 @@ export function createSplashScene(
 
   const resize = () => {
     const width = container.clientWidth || 1;
+    const height = container.clientHeight || 1;

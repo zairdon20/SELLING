@@ -438,3 +438,4 @@ function buildStreet() {
         new THREE.BoxGeometry(3.1, 0.07, 0.6),
         awnings[i % awnings.length]
       );
+      awning.position.set(0, 1.75, 0.85);

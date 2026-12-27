@@ -227,3 +227,4 @@ function buildRunner() {
     ear.position.set(0, 0, side * 0.2);
     head.add(ear);
   }
+

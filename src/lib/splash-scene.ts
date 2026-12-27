@@ -347,3 +347,4 @@ function buildCart() {
   }
   add(v(HANDLE.x, HANDLE.y, -0.36), v(HANDLE.x, HANDLE.y, 0.36), 0.032, COLORS.handle);
 
+  const wheels = [-0.34, 0.4].flatMap((x) =>

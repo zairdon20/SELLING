@@ -26,3 +26,4 @@ const CART_X = 1.28;
 const HANDLE = { x: -0.7, y: 1.36 }; // relative to the trolley
 
 const COLORS = {
+  skin: 0x8d5a3c,

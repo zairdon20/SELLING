@@ -147,3 +147,4 @@ export function createSplashScene(
 
 function mesh(geometry: THREE.BufferGeometry, color: number, roughness = 0.65) {
   const result = new THREE.Mesh(
+    geometry,

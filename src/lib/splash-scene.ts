@@ -76,3 +76,4 @@ export function createSplashScene(
   scene.add(ground);
 
   const runner = buildRunner();
+  scene.add(runner.root);

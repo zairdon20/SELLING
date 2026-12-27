@@ -84,3 +84,4 @@ export function createSplashScene(
   scene.add(street);
 
   const resize = () => {
+    const width = container.clientWidth || 1;

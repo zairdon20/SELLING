@@ -27,3 +27,4 @@ const HANDLE = { x: -0.7, y: 1.36 }; // relative to the trolley
 
 const COLORS = {
   skin: 0x8d5a3c,
+  hair: 0x1f1512,

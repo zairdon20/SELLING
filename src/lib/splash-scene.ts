@@ -138,3 +138,4 @@ export function createSplashScene(
         (object.material as THREE.Material).dispose();
       });
       sun.dispose();
+      renderer.dispose();

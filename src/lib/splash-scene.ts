@@ -434,3 +434,4 @@ function buildStreet() {
       glass.position.set(-0.5, 0.95, 0.61);
       const door = mesh(new THREE.BoxGeometry(0.65, 1.5, 0.05), 0x475569);
       door.position.set(1.0, 0.75, 0.61);
+      const awning = mesh(

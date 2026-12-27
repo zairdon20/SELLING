@@ -169,3 +169,4 @@ function rod(from: THREE.Vector3, to: THREE.Vector3, radius: number, color: numb
   const result = mesh(
     new THREE.CylinderGeometry(radius, radius, direction.length(), 8),
     color,
+    0.35

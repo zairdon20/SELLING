@@ -125,3 +125,4 @@ export function createSplashScene(
     renderer.setAnimationLoop(() => {
       pose((performance.now() - start) / 1000);
       render();
+    });

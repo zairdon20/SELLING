@@ -122,3 +122,4 @@ export function createSplashScene(
     render();
   } else {
     const start = performance.now();
+    renderer.setAnimationLoop(() => {

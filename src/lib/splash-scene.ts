@@ -373,3 +373,4 @@ function buildCart() {
   body.add(...gadgets);
 
   return {
+    root,

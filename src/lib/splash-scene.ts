@@ -7,3 +7,4 @@ import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeom
  * so there are no model files to download.
  *
  * The shopper runs on the spot facing +X while the street scrolls past.
+ */

@@ -396,3 +396,4 @@ function buildSlab(width: number, height: number, screenColor: number) {
   return slab;
 }
 
+function buildLaptop() {

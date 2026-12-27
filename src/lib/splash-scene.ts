@@ -171,3 +171,4 @@ function rod(from: THREE.Vector3, to: THREE.Vector3, radius: number, color: numb
     color,
     0.35
   );
+  result.position.copy(from).addScaledVector(direction, 0.5);

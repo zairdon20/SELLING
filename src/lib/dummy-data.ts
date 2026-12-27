@@ -237,7 +237,7 @@ export const dummyProducts: Product[] = [
       "Lenovo IdeaPad Slim 3 with a 15.6-inch display, efficient AMD processor, and a slim lightweight chassis. Great value for students.",
     price: 18000,
     category: "computers",
-    imageUrl: "/images/electronics/computer-6.png",
+    imageUrl: "/images/electronics/computer-6.jpg",
     sizes: ["256GB", "512GB", "1TB"],
     colors: ["Blue", "Black"],
     featured: false,

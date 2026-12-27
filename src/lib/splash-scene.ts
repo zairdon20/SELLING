@@ -212,3 +212,4 @@ function buildRunner() {
     COLORS.hair,
     0.95
   );
+  hair.rotation.z = 0.42;

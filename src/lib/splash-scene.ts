@@ -39,3 +39,4 @@ const COLORS = {
 
 export interface SplashScene {
   dispose: () => void;
+}

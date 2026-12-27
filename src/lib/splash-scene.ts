@@ -451,3 +451,4 @@ function buildStreet() {
       dash.position.set(x, 0.004, 1.1);
       street.add(dash);
     }
+  }

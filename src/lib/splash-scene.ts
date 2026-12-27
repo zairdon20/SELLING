@@ -363,3 +363,4 @@ function buildCart() {
   const laptop = buildLaptop();
   laptop.position.set(0.16, 1.0, 0.02);
   const tablet = buildSlab(0.44, 0.6, 0x8b5cf6);
+  tablet.position.set(-0.2, 1.02, -0.1);

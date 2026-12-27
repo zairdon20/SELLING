@@ -13,3 +13,4 @@ const SPEED = 5.2; // street units per second
 const STRIDE = 10.5; // radians per second of the run cycle
 const STREET_LENGTH = 32;
 const TEXT_HEIGHT = 210; // pixels taken by the wordmark in SplashScreen
+

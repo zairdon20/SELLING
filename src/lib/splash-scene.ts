@@ -52,3 +52,4 @@ export function createSplashScene(
   renderer.domElement.style.display = "block";
   container.appendChild(renderer.domElement);
 
+  const scene = new THREE.Scene();

@@ -57,3 +57,4 @@ export function createSplashScene(
 
   scene.add(new THREE.HemisphereLight(0xffffff, 0xc7d2fe, 2.2));
   const sun = new THREE.DirectionalLight(0xffffff, 2.6);
+  sun.position.set(3, 7, 5);

@@ -280,3 +280,4 @@ function buildRunner() {
         const swing = Math.sin(p);
         // The knee folds while the leg travels forward, and is nearly
         // straight while the foot is pushing back along the ground.
+        const knee = 0.22 + 1.45 * Math.max(0, Math.cos(p - 0.35));

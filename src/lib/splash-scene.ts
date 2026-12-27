@@ -452,3 +452,5 @@ function buildStreet() {
       street.add(dash);
     }
   }
+  return street;
+}

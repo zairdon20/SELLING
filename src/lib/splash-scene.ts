@@ -350,3 +350,4 @@ function buildCart() {
   const wheels = [-0.34, 0.4].flatMap((x) =>
     [-0.24, 0.24].map((z) => {
       const wheel = new THREE.Group();
+      wheel.position.set(x, 0.09, z);

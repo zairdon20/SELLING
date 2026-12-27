@@ -185,3 +185,4 @@ function buildRunner() {
   root.add(body);
 
   const torso = new THREE.Group();
+  torso.rotation.z = -LEAN;

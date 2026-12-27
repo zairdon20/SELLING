@@ -404,3 +404,4 @@ function buildLaptop() {
   lid.rotation.x = -0.25;
   const panel = buildSlab(0.58, 0.38, 0x34d399);
   panel.position.y = 0.19;
+  lid.add(panel);

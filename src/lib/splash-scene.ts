@@ -90,3 +90,4 @@ export function createSplashScene(
     camera.aspect = width / height;
     // The wordmark covers the bottom of the screen; fit the scene above it.
     const textHeight = Math.min(TEXT_HEIGHT, height / 2);
+    // Pull back on narrow or short screens to keep shopper and trolley in frame.

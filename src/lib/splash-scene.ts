@@ -291,3 +291,4 @@ function buildRunner() {
       torso.rotation.y = Math.sin(phase) * 0.12;
 
       // Near arm pumps opposite the near leg; far arm holds the trolley.
+      swingingArm.upper.rotation.z = 0.15 - Math.sin(phase) * 0.85;

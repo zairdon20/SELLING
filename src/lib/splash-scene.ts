@@ -68,3 +68,4 @@ export function createSplashScene(
   scene.add(sun);
 
   const ground = new THREE.Mesh(
+    new THREE.PlaneGeometry(60, 30),

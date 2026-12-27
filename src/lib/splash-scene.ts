@@ -301,3 +301,4 @@ function buildRunner() {
       const shoulder = Math.acos(
         (UPPER_ARM ** 2 + reach ** 2 - FOREARM ** 2) / (2 * UPPER_ARM * reach)
       );
+      const elbow = Math.acos(

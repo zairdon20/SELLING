@@ -95,3 +95,4 @@ export function createSplashScene(
       7.8,
       5.2 / camera.aspect,
       (4.9 * height) / (height - textHeight)
+    );

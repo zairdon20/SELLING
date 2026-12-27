@@ -277,3 +277,4 @@ function buildRunner() {
     pose(phase: number) {
       for (const { thigh, shin, foot, phase: offset } of legs) {
         const p = phase + offset;
+        const swing = Math.sin(p);

@@ -1,161 +1,139 @@
 "use client";
 
-import { useEffect, useState } from "react";
-import { motion, AnimatePresence } from "framer-motion";
-import { ShoppingCart, Smartphone, Laptop, Tablet } from "lucide-react";
+import { useCallback, useEffect, useRef, useState } from "react";
+import { motion, AnimatePresence, useReducedMotion } from "framer-motion";
+import { ShoppingCart } from "lucide-react";
+import type { SplashScene } from "@/lib/splash-scene";
 
 /**
- * Full-screen brand splash shown once per browser session on first visit.
+ * Full-screen brand splash shown once per browser session: a 3D shopper runs
+ * down the street behind a trolley of gadgets (see `lib/splash-scene.ts`).
  *
- * The animation tells a tiny "running off to shop" story: a shopping cart
- * rolls across the screen with a happy bounce while gadget icons (phone,
- * tablet, laptop) pop up in its wake, the TwendaChina wordmark fades in,
- * then the whole overlay lifts away to reveal the store.
- *
- * Dismiss behaviour:
- *   - auto-dismiss after ~2.4s
- *   - click anywhere to skip
- *   - sessionStorage flag prevents replay on subsequent navigation
+ *   - closes by itself DURATION_MS after the 3D scene is ready
+ *   - MAX_WAIT_MS caps the total time, so a slow download never blocks the store
+ *   - click, or press Escape, to skip
+ *   - without WebGL a plain cart icon is shown instead
+ *   - with "reduce motion" enabled the scene is a still frame
  */
 const STORAGE_KEY = "twendachina-splash-seen";
-const DURATION_MS = 2400;
+const DURATION_MS = 3800;
+const MAX_WAIT_MS = 7000;
+
+function alreadySeen() {
+  try {
+    return sessionStorage.getItem(STORAGE_KEY) === "1";
+  } catch {
+    return false; // storage can be blocked in private mode
+  }
+}
 
 export function SplashScreen() {
   const [show, setShow] = useState(false);
+  const [status, setStatus] = useState<"loading" | "ready" | "unsupported">("loading");
+  const stageRef = useRef<HTMLDivElement>(null);
+  const reduceMotion = useReducedMotion();
 
-  useEffect(() => {
-    // Only on the client; skip if already seen this session.
-    try {
-      if (sessionStorage.getItem(STORAGE_KEY) === "1") {
-        setShow(false);
-        return;
-      }
-    } catch {
-      /* sessionStorage may be unavailable (private mode) — fall through */
-    }
-    setShow(true);
-
-    const timer = setTimeout(() => dismiss(), DURATION_MS);
-    return () => clearTimeout(timer);
-  }, []);
-
-  const dismiss = () => {
+  const dismiss = useCallback(() => {
     setShow(false);
     try {
       sessionStorage.setItem(STORAGE_KEY, "1");
     } catch {
       /* ignore */
     }
-  };
+  }, []);
+
+  useEffect(() => {
+    if (!alreadySeen()) setShow(true);
+  }, []);
+
+  // Three.js is only downloaded when the splash is actually going to be shown.
+  useEffect(() => {
+    if (!show) return;
+    let cancelled = false;
+    let scene: SplashScene | undefined;
+
+    import("@/lib/splash-scene")
+      .then(({ createSplashScene }) => {
+        if (cancelled || !stageRef.current) return;
+        scene = createSplashScene(stageRef.current, { still: !!reduceMotion });
+        setStatus("ready");
+      })
+      .catch(() => {
+        if (!cancelled) setStatus("unsupported");
+      });
+
+    return () => {
+      cancelled = true;
+      // Keep the last frames on screen while the overlay fades out.
+      setTimeout(() => scene?.dispose(), 600);
+    };
+  }, [show, reduceMotion]);
+
+  useEffect(() => {
+    if (!show) return;
+    const timer = setTimeout(dismiss, MAX_WAIT_MS);
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === "Escape") dismiss();
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => {
+      clearTimeout(timer);
+      window.removeEventListener("keydown", onKeyDown);
+    };
+  }, [show, dismiss]);
+
+  useEffect(() => {
+    if (!show || status === "loading") return;
+    const timer = setTimeout(dismiss, DURATION_MS);
+    return () => clearTimeout(timer);
+  }, [show, status, dismiss]);
 
   return (
     <AnimatePresence>
       {show && (
         <motion.div
-          className="fixed inset-0 z-[100] flex flex-col items-center justify-center bg-white cursor-pointer select-none"
+          className="fixed inset-0 z-[100] flex cursor-pointer select-none flex-col items-center justify-end overflow-hidden pb-[7vh] bg-gradient-to-b from-sky-100 via-white to-emerald-50"
           initial={{ opacity: 1 }}
           exit={{ opacity: 0, transition: { duration: 0.5, ease: "easeInOut" } }}
           onClick={dismiss}
           aria-hidden="true"
+          data-splash={status}
         >
-          {/* Soft background glow */}
-          <div className="pointer-events-none absolute inset-0 overflow-hidden">
-            <div className="absolute -top-24 -left-24 h-72 w-72 rounded-full bg-blue-100 blur-3xl" />
-            <div className="absolute -bottom-24 -right-24 h-72 w-72 rounded-full bg-emerald-100 blur-3xl" />
-            <div className="absolute top-1/2 left-1/2 h-64 w-64 -translate-x-1/2 -translate-y-1/2 rounded-full bg-violet-100 blur-3xl" />
-          </div>
-
-          {/* Running shopping scene */}
-          <div className="relative mb-8 h-24 w-full max-w-sm overflow-hidden">
-            {/* Gadget icons popping up in the cart's wake */}
-            {[Smartphone, Tablet, Laptop].map((Icon, i) => (
-              <motion.div
-                key={i}
-                className="absolute top-2 text-blue-600"
-                initial={{ x: 60, y: 40, opacity: 0, scale: 0.4 }}
-                animate={{
-                  x: [60, 120 + i * 30, 180 + i * 30],
-                  y: [40, -8, 0],
-                  opacity: [0, 1, 0],
-                  scale: [0.4, 1, 0.6],
-                }}
-                transition={{
-                  duration: 1.8,
-                  delay: 0.3 + i * 0.25,
-                  ease: "easeOut",
-                }}
-              >
-                <Icon className="h-7 w-7" />
-              </motion.div>
-            ))}
-
-            {/* The rolling cart */}
-            <motion.div
-              className="absolute bottom-0 text-blue-700"
-              initial={{ x: -40 }}
-              animate={{ x: [-40, 360] }}
-              transition={{ duration: 1.9, ease: "easeInOut", delay: 0.2 }}
-            >
-              <motion.div
-                animate={{ y: [0, -8, 0] }}
-                transition={{
-                  duration: 0.4,
-                  repeat: 4,
-                  ease: "easeInOut",
-                  delay: 0.2,
-                }}
-              >
-                <ShoppingCart className="h-12 w-12" />
-              </motion.div>
-              {/* little speed lines */}
-              <motion.div
-                className="absolute -left-6 top-3 h-1 w-5 rounded-full bg-blue-300"
-                animate={{ opacity: [0, 1, 0] }}
-                transition={{ duration: 0.3, repeat: 6, delay: 0.3 }}
-              />
-            </motion.div>
-          </div>
-
-          {/* Wordmark */}
           <motion.div
-            initial={{ opacity: 0, y: 12 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ delay: 0.5, duration: 0.6, ease: "easeOut" }}
-            className="relative text-center"
-          >
-            <h1 className="text-3xl sm:text-4xl font-extrabold tracking-tight">
+            ref={stageRef}
+            className="absolute inset-0"
+            initial={{ opacity: 0 }}
+            animate={{ opacity: status === "ready" ? 1 : 0 }}
+            transition={{ duration: 0.4 }}
+          />
+          {status === "unsupported" && (
+            <ShoppingCart className="absolute top-1/3 h-24 w-24 text-blue-700" />
+          )}
+
+          <div className="relative px-4 text-center">
+            <p className="text-4xl font-extrabold tracking-tight sm:text-5xl">
               <span className="bg-gradient-to-r from-blue-700 via-violet-600 to-emerald-600 bg-clip-text text-transparent">
                 TwendaChina
               </span>
-            </h1>
-            <p className="mt-2 text-sm font-medium text-muted-foreground">
-              Your electronics store · Phones · Tablets · Computers
             </p>
-          </motion.div>
+            <p className="mt-2 text-sm font-medium text-neutral-600">
+              Phones · Tablets · Computers
+            </p>
+          </div>
 
-          {/* Loading bar */}
-          <motion.div
-            className="relative mt-8 h-1.5 w-48 overflow-hidden rounded-full bg-neutral-200"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 0.6 }}
-          >
+          <div className="relative mt-6 h-1.5 w-48 overflow-hidden rounded-full bg-neutral-200">
             <motion.div
               className="h-full rounded-full bg-gradient-to-r from-blue-600 to-emerald-500"
               initial={{ x: "-100%" }}
-              animate={{ x: "0%" }}
-              transition={{ duration: DURATION_MS / 1000, ease: "easeInOut" }}
+              animate={{ x: status === "loading" ? "-90%" : "0%" }}
+              transition={{
+                duration: status === "loading" ? 0.5 : DURATION_MS / 1000,
+                ease: "easeInOut",
+              }}
             />
-          </motion.div>
+          </div>
 
-          <motion.p
-            className="absolute bottom-6 text-xs text-muted-foreground"
-            initial={{ opacity: 0 }}
-            animate={{ opacity: 1 }}
-            transition={{ delay: 1 }}
-          >
-            Tap to skip
-          </motion.p>
+          <p className="relative mt-6 text-xs text-neutral-500">Tap to skip</p>
         </motion.div>
       )}
     </AnimatePresence>

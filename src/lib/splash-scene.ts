@@ -103,3 +103,4 @@ export function createSplashScene(
   };
 
   const pose = (time: number) => {
+    runner.pose(time * STRIDE);

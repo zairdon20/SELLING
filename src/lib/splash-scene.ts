@@ -371,3 +371,4 @@ function buildCart() {
   const gadgets = [laptop, tablet, phone];
   const restingHeights = gadgets.map((gadget) => gadget.position.y);
   body.add(...gadgets);
+

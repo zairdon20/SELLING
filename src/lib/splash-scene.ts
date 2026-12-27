@@ -383,3 +383,4 @@ function buildCart() {
           restingHeights[i] + Math.abs(Math.sin(time * STRIDE + i * 0.9)) * 0.07;
       });
     },
+  };

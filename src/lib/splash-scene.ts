@@ -189,3 +189,4 @@ function buildRunner() {
   body.add(torso);
 
   const chest = mesh(new THREE.CapsuleGeometry(0.2, 0.36, 8, 20), COLORS.shirt);
+  chest.position.y = 0.34;

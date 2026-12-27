@@ -251,3 +251,4 @@ function buildRunner() {
     const shoe = mesh(new RoundedBoxGeometry(0.29, 0.11, 0.14, 4, 0.045), COLORS.shoe);
     shoe.position.set(0.07, -0.03, 0);
     const sole = mesh(new RoundedBoxGeometry(0.3, 0.04, 0.145, 2, 0.015), COLORS.sole);
+    sole.position.set(0.07, -0.085, 0);

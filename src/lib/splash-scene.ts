@@ -388,3 +388,4 @@ function buildCart() {
 
 /** A phone or tablet, with its lit screen facing the camera (+Z). */
 function buildSlab(width: number, height: number, screenColor: number) {
+  const slab = new THREE.Group();

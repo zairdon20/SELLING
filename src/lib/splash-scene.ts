@@ -208,3 +208,4 @@ function buildRunner() {
   head.add(mesh(new THREE.SphereGeometry(0.2, 28, 22), COLORS.skin));
 
   const hair = mesh(
+    new THREE.SphereGeometry(0.215, 28, 18, 0, Math.PI * 2, 0, Math.PI * 0.52),

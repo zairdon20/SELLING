@@ -406,3 +406,4 @@ function buildLaptop() {
   panel.position.y = 0.19;
   lid.add(panel);
   laptop.add(base, lid);
+  laptop.rotation.y = 0.25;

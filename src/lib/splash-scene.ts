@@ -418,3 +418,4 @@ function buildStreet() {
   const shopCount = 8;
   const spacing = STREET_LENGTH / shopCount;
 
+  for (const copy of [0, 1, 2]) {

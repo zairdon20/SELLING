@@ -209,3 +209,4 @@ function buildRunner() {
 
   const hair = mesh(
     new THREE.SphereGeometry(0.215, 28, 18, 0, Math.PI * 2, 0, Math.PI * 0.52),
+    COLORS.hair,

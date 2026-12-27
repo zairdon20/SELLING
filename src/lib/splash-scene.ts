@@ -60,3 +60,4 @@ export function createSplashScene(
   sun.position.set(3, 7, 5);
   sun.castShadow = true;
   sun.shadow.mapSize.set(1024, 1024);
+  sun.shadow.camera.left = -4;

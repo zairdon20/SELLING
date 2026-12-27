@@ -192,3 +192,4 @@ function buildRunner() {
   chest.position.y = 0.34;
   chest.scale.set(0.85, 1, 1.1);
   torso.add(chest);
+

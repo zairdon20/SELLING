@@ -120,3 +120,4 @@ export function createSplashScene(
   if (still) {
     pose(0.12);
     render();
+  } else {

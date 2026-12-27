@@ -339,3 +339,4 @@ function buildCart() {
   }
 
   // Frame and handle.
+  for (const z of [-0.24, 0.24]) {

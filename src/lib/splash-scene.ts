@@ -219,3 +219,4 @@ function buildRunner() {
   nose.position.set(0.2, -0.02, 0);
   head.add(nose);
 
+  for (const side of [-1, 1]) {

@@ -37,3 +37,4 @@ const COLORS = {
   device: 0x111827,
 };
 
+export interface SplashScene {

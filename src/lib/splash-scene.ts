@@ -320,3 +320,4 @@ function buildCart() {
     body.add(rod(from, to, radius, color));
 
   // Basket: a wire box that flares towards the top.
+  const corner = (level: number, x: number, z: number) =>

@@ -184,3 +184,4 @@ function buildRunner() {
   const body = new THREE.Group();
   root.add(body);
 
+  const torso = new THREE.Group();

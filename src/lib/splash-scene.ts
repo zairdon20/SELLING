@@ -70,3 +70,4 @@ export function createSplashScene(
   const ground = new THREE.Mesh(
     new THREE.PlaneGeometry(60, 30),
     new THREE.ShadowMaterial({ opacity: 0.18 })
+  );

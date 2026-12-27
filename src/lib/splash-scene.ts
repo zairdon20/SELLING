@@ -31,3 +31,4 @@ const COLORS = {
   shirt: 0x2563eb,
   trousers: 0x1e293b,
   shoe: 0xf97316,
+  sole: 0xffffff,

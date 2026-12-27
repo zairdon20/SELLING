@@ -63,3 +63,4 @@ export function createSplashScene(
   sun.shadow.camera.left = -4;
   sun.shadow.camera.right = 4;
   sun.shadow.camera.top = 4;
+  sun.shadow.camera.bottom = -3;

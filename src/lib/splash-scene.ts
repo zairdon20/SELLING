@@ -4,3 +4,4 @@ import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeom
 /**
  * The 3D scene behind the splash screen: a stylised shopper sprinting along a
  * street behind a trolley full of gadgets. Everything is built from primitives,
+ * so there are no model files to download.

@@ -326,3 +326,4 @@ function buildCart() {
     const radius = level === 1 ? 0.022 : 0.012;
     add(corner(level, -1, -1), corner(level, 1, -1), radius);
     add(corner(level, 1, -1), corner(level, 1, 1), radius);
+    add(corner(level, 1, 1), corner(level, -1, 1), radius);

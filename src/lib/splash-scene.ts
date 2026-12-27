@@ -29,3 +29,4 @@ const COLORS = {
   skin: 0x8d5a3c,
   hair: 0x1f1512,
   shirt: 0x2563eb,
+  trousers: 0x1e293b,

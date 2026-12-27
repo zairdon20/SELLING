@@ -133,3 +133,4 @@ export function createSplashScene(
       renderer.setAnimationLoop(null);
       observer.disconnect();
       scene.traverse((object) => {
+        if (!(object instanceof THREE.Mesh)) return;

@@ -118,3 +118,4 @@ export function createSplashScene(
   resize();
 
   if (still) {
+    pose(0.12);

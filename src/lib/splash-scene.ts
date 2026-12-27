@@ -153,3 +153,4 @@ function mesh(geometry: THREE.BufferGeometry, color: number, roughness = 0.65) {
   result.castShadow = true;
   return result;
 }
+

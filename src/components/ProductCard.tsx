@@ -64,7 +64,7 @@ export function ProductCard({ product, whatsappNumber, variant = "phones" }: Pro
       onMouseLeave={() => setIsHovered(false)}
     >
       {/* Image Container */}
-      <div className="relative aspect-[3/4] overflow-hidden">
+      <div className="relative aspect-square overflow-hidden">
         {product.imageUrl ? (
           <Image
             src={product.imageUrl}

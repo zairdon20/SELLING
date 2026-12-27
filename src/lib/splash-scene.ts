@@ -161,3 +161,4 @@ function limb(length: number, radius: number, color: number) {
   segment.position.y = -length / 2;
   joint.add(segment);
   return joint;
+}

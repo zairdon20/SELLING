@@ -100,3 +100,4 @@ export function createSplashScene(
     camera.lookAt(0.7, 1.0, 0);
     camera.setViewOffset(width, height, 0, textHeight / 2, width, height);
     camera.updateProjectionMatrix();
+  };

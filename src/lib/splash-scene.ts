@@ -121,3 +121,4 @@ export function createSplashScene(
     pose(0.12);
     render();
   } else {
+    const start = performance.now();

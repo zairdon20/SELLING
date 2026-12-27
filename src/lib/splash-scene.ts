@@ -164,3 +164,4 @@ function limb(length: number, radius: number, color: number) {
 }
 
 /** A thin rod between two points. */
+function rod(from: THREE.Vector3, to: THREE.Vector3, radius: number, color: number) {

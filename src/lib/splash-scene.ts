@@ -389,3 +389,4 @@ function buildCart() {
 /** A phone or tablet, with its lit screen facing the camera (+Z). */
 function buildSlab(width: number, height: number, screenColor: number) {
   const slab = new THREE.Group();
+  slab.add(mesh(new RoundedBoxGeometry(width, height, 0.035, 4, 0.016), COLORS.device, 0.3));

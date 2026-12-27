@@ -354,3 +354,4 @@ function buildCart() {
       const tyre = mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.05, 20), COLORS.trousers);
       tyre.rotation.x = Math.PI / 2;
       const spoke = mesh(new THREE.BoxGeometry(0.12, 0.03, 0.056), COLORS.metal);
+      wheel.add(tyre, spoke);

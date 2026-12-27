@@ -324,3 +324,4 @@ function buildCart() {
     v(x * (0.4 + level * 0.1) + level * 0.04, 0.55 + level * 0.45, z * (0.24 + level * 0.06));
   for (const level of [0, 0.5, 1]) {
     const radius = level === 1 ? 0.022 : 0.012;
+    add(corner(level, -1, -1), corner(level, 1, -1), radius);

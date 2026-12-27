@@ -329,3 +329,4 @@ function buildCart() {
     add(corner(level, 1, 1), corner(level, -1, 1), radius);
     add(corner(level, -1, 1), corner(level, -1, -1), radius);
   }
+  for (let i = 0; i <= 6; i++) {

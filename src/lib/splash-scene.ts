@@ -257,3 +257,4 @@ function buildRunner() {
     return { thigh, shin, foot, phase: side > 0 ? 0 : Math.PI };
   });
 
+  const buildArm = (side: number) => {

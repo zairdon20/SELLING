@@ -294,3 +294,4 @@ function buildRunner() {
       swingingArm.upper.rotation.z = 0.15 - Math.sin(phase) * 0.85;
       swingingArm.fore.rotation.z = 1.5;
 
+      // Bend the far arm so its hand stays on the handle as the body bounces.

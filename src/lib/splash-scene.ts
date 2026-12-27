@@ -448,3 +448,4 @@ function buildStreet() {
         new THREE.MeshBasicMaterial({ color: 0xcbd5e1 })
       );
       dash.rotation.x = -Math.PI / 2;
+      dash.position.set(x, 0.004, 1.1);

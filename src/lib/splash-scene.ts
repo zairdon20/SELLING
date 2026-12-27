@@ -11,3 +11,4 @@ import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeom
 
 const SPEED = 5.2; // street units per second
 const STRIDE = 10.5; // radians per second of the run cycle
+const STREET_LENGTH = 32;

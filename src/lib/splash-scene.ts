@@ -20,3 +20,4 @@ const SHIN = 0.46;
 const LEAN = 0.2; // how far the torso tips into the run
 const SHOULDER_HEIGHT = 0.6;
 const UPPER_ARM = 0.27;
+const FOREARM = 0.31; // elbow to palm

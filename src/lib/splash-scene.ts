@@ -247,3 +247,4 @@ function buildRunner() {
 
     const foot = new THREE.Group();
     foot.position.y = -SHIN;
+    shin.add(foot);

@@ -107,3 +107,4 @@ export function createSplashScene(
     cart.pose(time);
     street.position.x = -((time * SPEED) % STREET_LENGTH);
   };
+

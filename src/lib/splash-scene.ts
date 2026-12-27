@@ -238,3 +238,4 @@ function buildRunner() {
 
   const legs = [-1, 1].map((side) => {
     const thigh = limb(THIGH, 0.095, COLORS.trousers);
+    thigh.position.z = side * 0.11;

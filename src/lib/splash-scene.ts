@@ -264,3 +264,4 @@ function buildRunner() {
     const fore = limb(0.27, 0.052, COLORS.skin);
     fore.position.y = -UPPER_ARM;
     upper.add(fore);
+    const hand = mesh(new THREE.SphereGeometry(0.066, 14, 12), COLORS.skin);

@@ -414,3 +414,4 @@ function buildLaptop() {
 function buildStreet() {
   const street = new THREE.Group();
   const palette = [0xbfdbfe, 0xddd6fe, 0xa7f3d0, 0xfde68a];
+  const awnings = [0x2563eb, 0x7c3aed, 0x059669, 0xf97316];

@@ -270,3 +270,4 @@ function buildRunner() {
     return { upper, fore };
   };
   const pushingArm = buildArm(-1);
+  const swingingArm = buildArm(1);

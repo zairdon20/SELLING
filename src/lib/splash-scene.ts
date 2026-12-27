@@ -102,3 +102,4 @@ export function createSplashScene(
     camera.updateProjectionMatrix();
   };
 
+  const pose = (time: number) => {

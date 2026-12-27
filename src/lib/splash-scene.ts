@@ -249,3 +249,4 @@ function buildRunner() {
     foot.position.y = -SHIN;
     shin.add(foot);
     const shoe = mesh(new RoundedBoxGeometry(0.29, 0.11, 0.14, 4, 0.045), COLORS.shoe);
+    shoe.position.set(0.07, -0.03, 0);

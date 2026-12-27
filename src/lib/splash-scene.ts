@@ -441,3 +441,4 @@ function buildStreet() {
       awning.position.set(0, 1.75, 0.85);
       awning.rotation.x = 0.35;
       shop.add(wall, glass, door, awning);
+      street.add(shop);

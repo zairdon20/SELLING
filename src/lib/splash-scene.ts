@@ -443,3 +443,4 @@ function buildStreet() {
       shop.add(wall, glass, door, awning);
       street.add(shop);
 
+      const dash = new THREE.Mesh(

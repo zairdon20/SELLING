@@ -375,3 +375,4 @@ function buildCart() {
   return {
     root,
     pose(time: number) {
+      body.position.y = Math.abs(Math.sin(time * 13)) * 0.018;

@@ -51,3 +51,4 @@ export function createSplashScene(
   renderer.shadowMap.enabled = true;
   renderer.domElement.style.display = "block";
   container.appendChild(renderer.domElement);
+

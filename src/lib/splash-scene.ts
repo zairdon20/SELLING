@@ -124,3 +124,4 @@ export function createSplashScene(
     const start = performance.now();
     renderer.setAnimationLoop(() => {
       pose((performance.now() - start) / 1000);
+      render();

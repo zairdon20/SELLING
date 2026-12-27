@@ -106,3 +106,4 @@ export function createSplashScene(
     runner.pose(time * STRIDE);
     cart.pose(time);
     street.position.x = -((time * SPEED) % STREET_LENGTH);
+  };

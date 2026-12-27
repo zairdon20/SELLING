@@ -142,3 +142,4 @@ export function createSplashScene(
       renderer.forceContextLoss();
       renderer.domElement.remove();
     },
+  };

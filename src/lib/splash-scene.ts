@@ -202,3 +202,4 @@ function buildRunner() {
   torso.add(neck);
 
   const head = new THREE.Group();
+  head.position.set(0.02, 0.98, 0);

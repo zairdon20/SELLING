@@ -449,3 +449,4 @@ function buildStreet() {
       );
       dash.rotation.x = -Math.PI / 2;
       dash.position.set(x, 0.004, 1.1);
+      street.add(dash);

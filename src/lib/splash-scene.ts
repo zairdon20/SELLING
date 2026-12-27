@@ -16,3 +16,4 @@ const TEXT_HEIGHT = 210; // pixels taken by the wordmark in SplashScreen
 
 const HIP_HEIGHT = 1.02;
 const THIGH = 0.46;
+const SHIN = 0.46;

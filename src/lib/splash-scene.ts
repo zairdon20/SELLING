@@ -299,3 +299,4 @@ function buildRunner() {
       const dy = root.position.y + Math.cos(LEAN) * SHOULDER_HEIGHT - HANDLE.y;
       const reach = Math.min(Math.hypot(dx, dy), UPPER_ARM + FOREARM - 0.001);
       const shoulder = Math.acos(
+        (UPPER_ARM ** 2 + reach ** 2 - FOREARM ** 2) / (2 * UPPER_ARM * reach)

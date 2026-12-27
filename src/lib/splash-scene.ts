@@ -6,3 +6,4 @@ import { RoundedBoxGeometry } from "three/examples/jsm/geometries/RoundedBoxGeom
  * street behind a trolley full of gadgets. Everything is built from primitives,
  * so there are no model files to download.
  *
+ * The shopper runs on the spot facing +X while the street scrolls past.

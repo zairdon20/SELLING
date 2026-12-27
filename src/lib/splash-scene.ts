@@ -437,3 +437,4 @@ function buildStreet() {
       const awning = mesh(
         new THREE.BoxGeometry(3.1, 0.07, 0.6),
         awnings[i % awnings.length]
+      );

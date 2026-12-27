@@ -285,3 +285,4 @@ function buildRunner() {
         shin.rotation.z = -knee;
         foot.rotation.z = -0.1 + knee * 0.25 - swing * 0.15;
       }
+

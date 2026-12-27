@@ -290,3 +290,4 @@ function buildRunner() {
       root.position.y = HIP_HEIGHT + 0.05 + 0.05 * Math.cos(phase * 2);
       torso.rotation.y = Math.sin(phase) * 0.12;
 
+      // Near arm pumps opposite the near leg; far arm holds the trolley.

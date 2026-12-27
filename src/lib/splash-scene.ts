@@ -295,3 +295,4 @@ function buildRunner() {
       swingingArm.fore.rotation.z = 1.5;
 
       // Bend the far arm so its hand stays on the handle as the body bounces.
+      const dx = CART_X + HANDLE.x - Math.sin(LEAN) * SHOULDER_HEIGHT;

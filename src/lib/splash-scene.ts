@@ -417,3 +417,4 @@ function buildStreet() {
   const awnings = [0x2563eb, 0x7c3aed, 0x059669, 0xf97316];
   const shopCount = 8;
   const spacing = STREET_LENGTH / shopCount;
+

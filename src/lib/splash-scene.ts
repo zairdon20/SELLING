@@ -357,3 +357,4 @@ function buildCart() {
       wheel.add(tyre, spoke);
       root.add(wheel);
       return wheel;
+    })

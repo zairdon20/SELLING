@@ -240,3 +240,4 @@ function buildRunner() {
     const thigh = limb(THIGH, 0.095, COLORS.trousers);
     thigh.position.z = side * 0.11;
     body.add(thigh);
+

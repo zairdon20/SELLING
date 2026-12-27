@@ -296,3 +296,4 @@ function buildRunner() {
 
       // Bend the far arm so its hand stays on the handle as the body bounces.
       const dx = CART_X + HANDLE.x - Math.sin(LEAN) * SHOULDER_HEIGHT;
+      const dy = root.position.y + Math.cos(LEAN) * SHOULDER_HEIGHT - HANDLE.y;

@@ -30,3 +30,4 @@ const COLORS = {
   hair: 0x1f1512,
   shirt: 0x2563eb,
   trousers: 0x1e293b,
+  shoe: 0xf97316,

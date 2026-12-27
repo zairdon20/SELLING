@@ -4,6 +4,8 @@ import { isAdminSession } from '@/lib/auth';
 import type { Product } from '@/types/product';
 import { dummyProducts } from '@/lib/dummy-data';
 
+const CATEGORIES = ['phones', 'tablets', 'computers'];
+
 function toProduct(row: {
   id: string; name: string; description: string; price: number;
   category: string; imageUrl: string; sizes: string; colors: string;
@@ -25,8 +27,10 @@ export async function GET(request: NextRequest) {
     const category = searchParams.get('category');
     const featured = searchParams.get('featured');
 
-    const where: Record<string, unknown> = {};
-    if (category && ['phones', 'tablets', 'computers'].includes(category)) where.category = category;
+    // Rows left over from the old clothing catalogue (men/women/children) stay in
+    // the database but must not appear in the electronics storefront.
+    const where: Record<string, unknown> = { category: { in: CATEGORIES } };
+    if (category && CATEGORIES.includes(category)) where.category = category;
     if (featured === 'true') where.featured = true;
 
     let products: Product[] = [];

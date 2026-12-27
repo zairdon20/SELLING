@@ -163,3 +163,4 @@ function limb(length: number, radius: number, color: number) {
   return joint;
 }
 
+/** A thin rod between two points. */

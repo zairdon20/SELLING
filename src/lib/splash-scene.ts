@@ -225,3 +225,4 @@ function buildRunner() {
     head.add(eye);
     const ear = mesh(new THREE.SphereGeometry(0.04, 12, 10), COLORS.skin);
     ear.position.set(0, 0, side * 0.2);
+    head.add(ear);

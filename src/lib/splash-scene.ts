@@ -67,3 +67,4 @@ export function createSplashScene(
   sun.shadow.normalBias = 0.03;
   scene.add(sun);
 
+  const ground = new THREE.Mesh(

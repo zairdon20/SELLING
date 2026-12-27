@@ -230,3 +230,4 @@ function buildRunner() {
 
   const smile = mesh(
     new THREE.TorusGeometry(0.055, 0.009, 8, 16, Math.PI),
+    0xffffff

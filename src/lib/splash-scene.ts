@@ -228,3 +228,4 @@ function buildRunner() {
     head.add(ear);
   }
 
+  const smile = mesh(

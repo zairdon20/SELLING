@@ -311,3 +311,4 @@ function buildRunner() {
 }
 
 function buildCart() {
+  const root = new THREE.Group();

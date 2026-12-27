@@ -180,3 +180,4 @@ function rod(from: THREE.Vector3, to: THREE.Vector3, radius: number, color: numb
 }
 
 function buildRunner() {
+  const root = new THREE.Group();

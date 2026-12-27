@@ -215,3 +215,4 @@ function buildRunner() {
   hair.rotation.z = 0.42;
   head.add(hair);
 
+  const nose = mesh(new THREE.SphereGeometry(0.03, 12, 10), COLORS.skin);

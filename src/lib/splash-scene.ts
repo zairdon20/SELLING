@@ -286,3 +286,4 @@ function buildRunner() {
         foot.rotation.z = -0.1 + knee * 0.25 - swing * 0.15;
       }
 
+      // Two bounces per stride, one for each footfall.

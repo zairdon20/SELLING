@@ -235,3 +235,4 @@ function buildRunner() {
   smile.position.set(0.185, -0.06, 0);
   smile.rotation.set(0, Math.PI / 2, Math.PI);
   head.add(smile);
+

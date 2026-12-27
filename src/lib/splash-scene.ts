@@ -358,3 +358,4 @@ function buildCart() {
       root.add(wheel);
       return wheel;
     })
+  );

@@ -205,3 +205,4 @@ function buildRunner() {
   head.position.set(0.02, 0.98, 0);
   head.rotation.z = 0.16; // keep looking ahead despite the lean
   torso.add(head);
+  head.add(mesh(new THREE.SphereGeometry(0.2, 28, 22), COLORS.skin));

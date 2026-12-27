@@ -298,3 +298,4 @@ function buildRunner() {
       const dx = CART_X + HANDLE.x - Math.sin(LEAN) * SHOULDER_HEIGHT;
       const dy = root.position.y + Math.cos(LEAN) * SHOULDER_HEIGHT - HANDLE.y;
       const reach = Math.min(Math.hypot(dx, dy), UPPER_ARM + FOREARM - 0.001);
+      const shoulder = Math.acos(

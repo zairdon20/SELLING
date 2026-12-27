@@ -188,3 +188,4 @@ function buildRunner() {
   torso.rotation.z = -LEAN;
   body.add(torso);
 
+  const chest = mesh(new THREE.CapsuleGeometry(0.2, 0.36, 8, 20), COLORS.shirt);

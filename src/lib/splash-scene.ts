@@ -50,3 +50,4 @@ export function createSplashScene(
   renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));
   renderer.shadowMap.enabled = true;
   renderer.domElement.style.display = "block";
+  container.appendChild(renderer.domElement);

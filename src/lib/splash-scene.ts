@@ -283,3 +283,4 @@ function buildRunner() {
         const knee = 0.22 + 1.45 * Math.max(0, Math.cos(p - 0.35));
         thigh.rotation.z = 0.18 + swing * 0.8;
         shin.rotation.z = -knee;
+        foot.rotation.z = -0.1 + knee * 0.25 - swing * 0.15;

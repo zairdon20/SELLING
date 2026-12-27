@@ -315,3 +315,4 @@ function buildCart() {
   const body = new THREE.Group();
   root.add(body);
 
+  const v = (x: number, y: number, z: number) => new THREE.Vector3(x, y, z);

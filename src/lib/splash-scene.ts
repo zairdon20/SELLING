@@ -75,3 +75,4 @@ export function createSplashScene(
   ground.receiveShadow = true;
   scene.add(ground);
 
+  const runner = buildRunner();

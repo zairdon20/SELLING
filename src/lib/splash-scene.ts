@@ -319,3 +319,4 @@ function buildCart() {
   const add = (from: THREE.Vector3, to: THREE.Vector3, radius = 0.013, color = COLORS.metal) =>
     body.add(rod(from, to, radius, color));
 
+  // Basket: a wire box that flares towards the top.

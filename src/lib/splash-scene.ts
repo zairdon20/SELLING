@@ -41,3 +41,4 @@ export interface SplashScene {
   dispose: () => void;
 }
 
+/** Throws if WebGL is unavailable; the caller decides what to show instead. */

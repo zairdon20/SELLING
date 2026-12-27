@@ -386,3 +386,4 @@ function buildCart() {
   };
 }
 
+/** A phone or tablet, with its lit screen facing the camera (+Z). */

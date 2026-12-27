@@ -132,3 +132,4 @@ export function createSplashScene(
     dispose() {
       renderer.setAnimationLoop(null);
       observer.disconnect();
+      scene.traverse((object) => {

@@ -422,3 +422,4 @@ function buildStreet() {
     for (let i = 0; i < shopCount; i++) {
       const x = (copy - 1) * STREET_LENGTH + i * spacing;
       const height = 2.5 + ((i * 7) % 4) * 0.45;
+

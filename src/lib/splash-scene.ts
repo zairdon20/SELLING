@@ -108,3 +108,4 @@ export function createSplashScene(
     street.position.x = -((time * SPEED) % STREET_LENGTH);
   };
 
+  const render = () => renderer.render(scene, camera);

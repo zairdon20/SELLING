@@ -193,3 +193,4 @@ function buildRunner() {
   chest.scale.set(0.85, 1, 1.1);
   torso.add(chest);
 
+  const hips = mesh(new THREE.SphereGeometry(0.19, 20, 16), COLORS.trousers);

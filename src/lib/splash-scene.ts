@@ -92,3 +92,4 @@ export function createSplashScene(
     const textHeight = Math.min(TEXT_HEIGHT, height / 2);
     // Pull back on narrow or short screens to keep shopper and trolley in frame.
     const distance = Math.max(
+      7.8,

@@ -64,3 +64,4 @@ export function createSplashScene(
   sun.shadow.camera.right = 4;
   sun.shadow.camera.top = 4;
   sun.shadow.camera.bottom = -3;
+  sun.shadow.normalBias = 0.03;

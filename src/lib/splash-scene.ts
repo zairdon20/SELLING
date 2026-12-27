@@ -409,3 +409,4 @@ function buildLaptop() {
   laptop.rotation.y = 0.25;
   return laptop;
 }
+

@@ -71,3 +71,4 @@ export function createSplashScene(
     new THREE.PlaneGeometry(60, 30),
     new THREE.ShadowMaterial({ opacity: 0.18 })
   );
+  ground.rotation.x = -Math.PI / 2;

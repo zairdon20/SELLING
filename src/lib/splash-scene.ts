@@ -45,3 +45,4 @@ export interface SplashScene {
 export function createSplashScene(
   container: HTMLElement,
   { still = false }: { still?: boolean } = {}
+): SplashScene {

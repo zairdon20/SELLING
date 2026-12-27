@@ -431,3 +431,4 @@ function buildStreet() {
       );
       wall.position.y = height / 2;
       const glass = mesh(new THREE.BoxGeometry(1.7, 1.1, 0.05), 0xf8fafc, 0.2);
+      glass.position.set(-0.5, 0.95, 0.61);

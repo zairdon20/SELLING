@@ -93,3 +93,4 @@ export function createSplashScene(
     // Pull back on narrow or short screens to keep shopper and trolley in frame.
     const distance = Math.max(
       7.8,
+      5.2 / camera.aspect,

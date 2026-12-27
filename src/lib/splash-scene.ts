@@ -360,3 +360,4 @@ function buildCart() {
     })
   );
 
+  const laptop = buildLaptop();

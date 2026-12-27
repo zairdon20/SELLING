@@ -25,3 +25,4 @@ const FOREARM = 0.31; // elbow to palm
 const CART_X = 1.28;
 const HANDLE = { x: -0.7, y: 1.36 }; // relative to the trolley
 
+const COLORS = {

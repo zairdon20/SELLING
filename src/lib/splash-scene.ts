@@ -155,3 +155,4 @@ function mesh(geometry: THREE.BufferGeometry, color: number, roughness = 0.65) {
 }
 
 /** A capsule hanging down from its joint at the group's origin. */
+function limb(length: number, radius: number, color: number) {

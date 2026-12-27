@@ -236,3 +236,4 @@ function buildRunner() {
   smile.rotation.set(0, Math.PI / 2, Math.PI);
   head.add(smile);
 
+  const legs = [-1, 1].map((side) => {

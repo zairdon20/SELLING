@@ -78,3 +78,4 @@ export function createSplashScene(
   const runner = buildRunner();
   scene.add(runner.root);
   const cart = buildCart();
+  cart.root.position.x = CART_X;

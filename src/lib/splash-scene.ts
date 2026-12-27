@@ -306,3 +306,4 @@ function buildRunner() {
       );
       pushingArm.upper.rotation.z = Math.atan2(dx, dy) - shoulder + LEAN;
       pushingArm.fore.rotation.z = Math.PI - elbow;
+    },

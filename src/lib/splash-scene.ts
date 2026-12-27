@@ -55,3 +55,4 @@ export function createSplashScene(
   const scene = new THREE.Scene();
   const camera = new THREE.PerspectiveCamera(32, 1, 0.1, 60);
 
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xc7d2fe, 2.2));

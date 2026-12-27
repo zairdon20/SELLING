@@ -115,3 +115,4 @@ export function createSplashScene(
     render();
   });
   observer.observe(container);
+  resize();

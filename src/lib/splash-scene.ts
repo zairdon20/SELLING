@@ -223,3 +223,4 @@ function buildRunner() {
     const eye = mesh(new THREE.SphereGeometry(0.024, 12, 10), COLORS.hair, 0.2);
     eye.position.set(0.18, 0.035, side * 0.075);
     head.add(eye);
+    const ear = mesh(new THREE.SphereGeometry(0.04, 12, 10), COLORS.skin);

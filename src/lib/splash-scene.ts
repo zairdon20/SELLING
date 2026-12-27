@@ -420,3 +420,4 @@ function buildStreet() {
 
   for (const copy of [0, 1, 2]) {
     for (let i = 0; i < shopCount; i++) {
+      const x = (copy - 1) * STREET_LENGTH + i * spacing;

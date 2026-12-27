@@ -361,3 +361,4 @@ function buildCart() {
   );
 
   const laptop = buildLaptop();
+  laptop.position.set(0.16, 1.0, 0.02);

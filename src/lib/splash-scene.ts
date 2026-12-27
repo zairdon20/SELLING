@@ -214,3 +214,4 @@ function buildRunner() {
   );
   hair.rotation.z = 0.42;
   head.add(hair);
+

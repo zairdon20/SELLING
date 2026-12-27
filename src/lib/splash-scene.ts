@@ -97,3 +97,4 @@ export function createSplashScene(
       (4.9 * height) / (height - textHeight)
     );
     camera.position.set(0.7 + distance * 0.42, 1.5 + distance * 0.16, distance * 0.9);
+    camera.lookAt(0.7, 1.0, 0);

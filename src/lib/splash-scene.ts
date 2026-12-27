@@ -151,3 +151,4 @@ function mesh(geometry: THREE.BufferGeometry, color: number, roughness = 0.65) {
     new THREE.MeshStandardMaterial({ color, roughness })
   );
   result.castShadow = true;
+  return result;

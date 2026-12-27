@@ -175,3 +175,4 @@ function rod(from: THREE.Vector3, to: THREE.Vector3, radius: number, color: numb
   result.quaternion.setFromUnitVectors(
     new THREE.Vector3(0, 1, 0),
     direction.normalize()
+  );

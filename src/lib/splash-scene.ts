@@ -47,3 +47,4 @@ export function createSplashScene(
   { still = false }: { still?: boolean } = {}
 ): SplashScene {
   const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });
+  renderer.setPixelRatio(Math.min(window.devicePixelRatio, 2));

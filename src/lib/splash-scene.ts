@@ -408,3 +408,4 @@ function buildLaptop() {
   laptop.add(base, lid);
   laptop.rotation.y = 0.25;
   return laptop;
+}

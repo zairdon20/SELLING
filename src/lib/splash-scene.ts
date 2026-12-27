@@ -34,3 +34,4 @@ const COLORS = {
   sole: 0xffffff,
   metal: 0x94a3b8,
   handle: 0x10b981,
+  device: 0x111827,

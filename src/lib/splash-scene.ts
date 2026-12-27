@@ -237,3 +237,4 @@ function buildRunner() {
   head.add(smile);
 
   const legs = [-1, 1].map((side) => {
+    const thigh = limb(THIGH, 0.095, COLORS.trousers);

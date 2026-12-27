@@ -197,3 +197,4 @@ function buildRunner() {
   hips.scale.set(0.9, 0.8, 1.08);
   body.add(hips);
 
+  const neck = mesh(new THREE.CylinderGeometry(0.07, 0.08, 0.16, 14), COLORS.skin);

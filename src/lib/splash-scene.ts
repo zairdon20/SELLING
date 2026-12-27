@@ -439,3 +439,4 @@ function buildStreet() {
         awnings[i % awnings.length]
       );
       awning.position.set(0, 1.75, 0.85);
+      awning.rotation.x = 0.35;

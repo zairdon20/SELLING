@@ -32,3 +32,4 @@ const COLORS = {
   trousers: 0x1e293b,
   shoe: 0xf97316,
   sole: 0xffffff,
+  metal: 0x94a3b8,

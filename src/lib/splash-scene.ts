@@ -352,3 +352,4 @@ function buildCart() {
       const wheel = new THREE.Group();
       wheel.position.set(x, 0.09, z);
       const tyre = mesh(new THREE.CylinderGeometry(0.09, 0.09, 0.05, 20), COLORS.trousers);
+      tyre.rotation.x = Math.PI / 2;

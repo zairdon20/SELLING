@@ -367,3 +367,4 @@ function buildCart() {
   tablet.rotation.set(0, 0.35, 0.12);
   const phone = buildSlab(0.21, 0.43, 0x38bdf8);
   phone.position.set(-0.17, 1.06, 0.17);
+  phone.rotation.set(0, 0.3, -0.14);

@@ -46,3 +46,4 @@ export function createSplashScene(
   container: HTMLElement,
   { still = false }: { still?: boolean } = {}
 ): SplashScene {
+  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true });

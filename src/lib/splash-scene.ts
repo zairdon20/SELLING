@@ -159,3 +159,4 @@ function limb(length: number, radius: number, color: number) {
   const joint = new THREE.Group();
   const segment = mesh(new THREE.CapsuleGeometry(radius, length, 6, 14), color);
   segment.position.y = -length / 2;
+  joint.add(segment);

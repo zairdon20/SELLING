@@ -216,3 +216,4 @@ function buildRunner() {
   head.add(hair);
 
   const nose = mesh(new THREE.SphereGeometry(0.03, 12, 10), COLORS.skin);
+  nose.position.set(0.2, -0.02, 0);

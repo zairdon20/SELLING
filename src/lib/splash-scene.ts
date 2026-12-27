@@ -413,3 +413,4 @@ function buildLaptop() {
 /** Three identical stretches of street, so the scroll can wrap unnoticed. */
 function buildStreet() {
   const street = new THREE.Group();
+  const palette = [0xbfdbfe, 0xddd6fe, 0xa7f3d0, 0xfde68a];

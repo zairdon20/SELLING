@@ -410,3 +410,4 @@ function buildLaptop() {
   return laptop;
 }
 
+/** Three identical stretches of street, so the scroll can wrap unnoticed. */

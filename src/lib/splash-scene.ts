@@ -330,3 +330,4 @@ function buildCart() {
     add(corner(level, -1, 1), corner(level, -1, -1), radius);
   }
   for (let i = 0; i <= 6; i++) {
+    const x = -1 + i / 3;

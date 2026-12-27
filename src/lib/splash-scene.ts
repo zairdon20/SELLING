@@ -140,3 +140,4 @@ export function createSplashScene(
       sun.dispose();
       renderer.dispose();
       renderer.forceContextLoss();
+      renderer.domElement.remove();

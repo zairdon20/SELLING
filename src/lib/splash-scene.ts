@@ -447,3 +447,4 @@ function buildStreet() {
         new THREE.PlaneGeometry(1.5, 0.08),
         new THREE.MeshBasicMaterial({ color: 0xcbd5e1 })
       );
+      dash.rotation.x = -Math.PI / 2;
